@@ -190,16 +190,6 @@ brewnbite/
     routes/web.php         All routes
 ```
 
-## Roadmap
-
-- [ ] Submit ratings from the order history page (the rating form is in place, the endpoint is not)
-- [ ] Promo redemption from the promo page
-- [ ] Deduct balance and menu stock at checkout
-- [ ] Credit top-ups only after Midtrans confirms the payment through its notification
-- [ ] Apply role middleware to customer and employee routes, and make the admin check match the integer role values
-- [ ] Move API keys into `.env`
-- [ ] Automated tests
-
 ## Team
 
 | Contributor | Main areas |
@@ -208,7 +198,3 @@ brewnbite/
 | Darren Cahya Wijaya | Admin master data, user management, profile pictures |
 | Kyora02 | Role-based login, menu display and search, cart |
 | [Merry Febyanti](https://github.com/merryfeby) | Customer UI, API Intergration, Midtrans top-up, weather and news integration, order history |
-
-## Acknowledgements
-
-[Laravel](https://laravel.com), [AdminLTE](https://adminlte.io), [Flowbite](https://flowbite.com), [Midtrans](https://midtrans.com), [OpenWeatherMap](https://openweathermap.org), [NewsAPI](https://newsapi.org)
